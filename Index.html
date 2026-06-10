@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bewket Gezahegn | Front-End Developer</title>
+    <meta name="description" content="Personal portfolio of Bewket Gezahegn, a Front-End Developer specializing in building clean, responsive, and performant web applications.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main Navigation">
+            <a href="#home" class="nav-logo">Bewket<span>.</span></a>
+            
+            <ul class="nav-menu" id="nav-menu" role="menu">
+                <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+                <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+                <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+
+            <div class="nav-utilities">
+                <button id="theme-toggle" aria-label="Toggle color theme" title="Toggle Theme">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="menu-bar" aria-hidden="true"></span>
+                    <span class="menu-bar" aria-hidden="true"></span>
+                    <span class="menu-bar" aria-hidden="true"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-text scroll-reveal">
+                    <h1 class="hero-name">Bewket Gezahegn</h1>
+                    <p class="hero-role">Front-End Developer</p>
+                    <p class="hero-desc">I build clean and responsive websites using HTML, CSS, and JavaScript focused on performance and usability.</p>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/251918349007" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i> Contact on WhatsApp
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                    </div>
+                </div>
+                <div class="hero-graphic scroll-reveal">
+                    <div class="hero-image-wrapper">
+                        <img src="hero.webp" alt="Bewket Gezahegn - Front-End Developer workspace setup with clean code code-editor layout structure" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-title-block scroll-reveal">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="about-content grid-two scroll-reveal">
+                    <div class="about-text">
+                        <h3>Who I Am</h3>
+                        <p>I am a student learning front-end web development. I focus on HTML, CSS, and JavaScript and I practice by building real projects step by step.</p>
+                        <p>My goal is to become a professional web developer and start earning through freelancing by building useful and simple websites for clients.</p>
+                    </div>
+                    <div class="about-metrics">
+                        <div class="metric-card">
+                            <span class="metric-number">100%</span>
+                            <span class="metric-label">Responsive Layouts</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-number">Clean</span>
+                            <span class="metric-label">Semantic Codebases</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-title-block scroll-reveal">
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="skills-grid scroll-reveal">
+                    <div class="skill-item">
+                        <i class="fab fa-html5 html-brand" aria-hidden="true"></i>
+                        <h3>HTML</h3>
+                        <p>I can build clean and structured web pages using semantic HTML.</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt css-brand" aria-hidden="true"></i>
+                        <h3>CSS</h3>
+                        <p>I create responsive layouts using Flexbox and Grid to make websites look good on all devices.</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js javascript-brand" aria-hidden="true"></i>
+                        <h3>JavaScript</h3>
+                        <p>I use JavaScript to add basic interactivity and functionality to websites.</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-github github-brand" aria-hidden="true"></i>
+                        <h3>GitHub</h3>
+                        <p>I use GitHub to store and track my coding projects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-title-block scroll-reveal">
+                    <h2 class="section-title">My Projects</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="projects-grid scroll-reveal">
+                    <article class="project-card">
+                        <div class="project-img">
+                            <img src="p.jpg" alt="Simple Landing Page Interface Design">
+                        </div>
+                        <div class="project-body">
+                            <h3>Simple Landing Page</h3>
+                            <p>A basic landing page built while learning HTML and CSS layout structure.</p>
+                            <div class="project-tags"><span>HTML5</span><span>CSS3</span></div>
+                            <a href="https://github.com/bewketgeze" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code for Simple Landing Page on GitHub">Source Code <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img">
+                            <img src="p.jpg" alt="E-commerce UI Practice Layout Screenshot">
+                        </div>
+                        <div class="project-body">
+                            <h3>E-commerce UI Practice</h3>
+                            <p>A simple design of an online store interface created to practice responsive layouts.</p>
+                            <div class="project-tags"><span>CSS Grid</span><span>Flexbox</span></div>
+                            <a href="https://github.com/bewketgeze" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code for E-commerce UI Practice on GitHub">Source Code <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img">
+                            <img src="p.jpg" alt="Weather App Data Visualization Interface Layout">
+                        </div>
+                        <div class="project-body">
+                            <h3>Weather App (Practice Project)</h3>
+                            <p>A small project using JavaScript to display weather data from an API.</p>
+                            <div class="project-tags"><span>JavaScript</span><span>REST API</span></div>
+                            <a href="https://github.com/bewketgeze" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code for Weather App on GitHub">Source Code <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-img">
+                            <img src="p.jpg" alt="Task Manager System Interactive Screen Capture">
+                        </div>
+                        <div class="project-body">
+                            <h3>Task Manager</h3>
+                            <p>A simple to-do list app built using JavaScript and local storage.</p>
+                            <div class="project-tags"><span>ES6+ JS</span><span>Local Storage</span></div>
+                            <a href="https://github.com/bewketgeze" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code for Task Manager on GitHub">Source Code <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-title-block scroll-reveal">
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="contact-grid grid-two scroll-reveal">
+                    <div class="contact-message">
+                        <h3>Let’s Work Together</h3>
+                        <p>If you need a simple website or want to work with me, feel free to contact me. I’m open to small freelance projects and learning opportunities.</p>
+                        
+                        <div class="direct-channels">
+                            <a href="https://wa.me/251918349007" target="_blank" rel="noopener noreferrer" class="channel-card">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                <div>
+                                    <span>WhatsApp</span>
+                                    <strong>+251 918 349 007</strong>
+                                </div>
+                            </a>
+                            <a href="mailto:bewketgeze@gmail.com" class="channel-card">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div>
+                                    <span>Email Address</span>
+                                    <strong>bewketgeze@gmail.com</strong>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="social-channels">
+                            <a href="https://github.com/bewketgeze" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fab fa-github" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+
+                    <form action="https://formspree.io/f/xbdedglz" method="POST" class="contact-form" aria-label="Contact Form">
+                        <div class="form-row">
+                            <label for="form-name">Full Name</label>
+                            <input type="text" id="form-name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-row">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" name="email" required placeholder="name@example.com">
+                        </div>
+                        <div class="form-row">
+                            <label for="form-message">Message Details</label>
+                            <textarea id="form-message" name="message" rows="5" required placeholder="Your message details..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Bewket Gezahegn. Built with HTML, CSS, and JavaScript while learning web development.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
