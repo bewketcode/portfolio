@@ -266,7 +266,7 @@ body {
             position: relative;
             width: clamp(260px, 35vw, 360px);
             height: clamp(260px, 35vw, 360px);
-            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            border-radius: 50% 90% 90% 50% / 50% 60% 90% 90%;
             overflow: hidden;
             box-shadow: 0 15px 35px var(--shadow);
             border: 2px solid var(--border-glass);
